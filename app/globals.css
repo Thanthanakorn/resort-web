@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply font-body bg-resort-accent text-resort-dark;
+}
+
+a {
+  @apply text-resort-primary hover:text-resort-dark transition-colors;
+}
+
+button {
+  @apply font-heading;
+}
